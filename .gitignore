@@ -1,0 +1,10 @@
+.DS_Store
+Thumbs.db
+*.log
+.env
+build/
+.dart_tool/
+.idea/
+android/local.properties
+.flutter-plugins*
+*.iml
